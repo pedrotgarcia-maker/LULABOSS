@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  user-select: none;
+}
+
+.game-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #000;
+  padding: 12px;
+  border: 4px solid #e52521;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.hud {
+  width: 800px;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background-color: #000;
+  border-bottom: 2px solid #333;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.hud-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hud-item .label {
+  font-size: 12px;
+  color: #fbd000;
+  margin-bottom: 2px;
+}
+
+canvas {
+  display: block;
+  background-color: #5c94fc;
+  image-rendering: pixelated;
+}
+
+.controls-hint {
+  width: 800px;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0 2px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.78);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-box {
+  background: #222;
+  border: 4px solid #fbd000;
+  border-radius: 8px;
+  padding: 32px 48px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(251, 208, 0, 0.4);
+}
+
+.overlay-box h1 {
+  font-size: 36px;
+  color: #e52521;
+  margin-bottom: 12px;
+  text-shadow: 2px 2px #000;
+}
+
+.overlay-box.victory h1 {
+  color: #43b047;
+}
+
+.overlay-box p {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.final-score {
+  font-size: 22px;
+  color: #fbd000;
+  font-weight: bold;
+  margin-bottom: 24px !important;
+}
+
+#restart-btn {
+  background-color: #e52521;
+  color: #fff;
+  border: 3px solid #fff;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+#restart-btn:hover {
+  background-color: #ff3b30;
+  transform: scale(1.05);
+}
+
+#restart-btn:active {
+  transform: scale(0.97);
+}

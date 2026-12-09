@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Mario Bros 1985 - Combate e Mapa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="hud">
+      <div class="hud-item">
+        <span class="label">MARIO</span>
+        <span id="score">000000</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">MOEDAS</span>
+        <span id="coins">00</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">VIDAS</span>
+        <span id="lives">3</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">MAPA</span>
+        <span id="progress">0%</span>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="480"></canvas>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="overlay-box">
+        <h1 id="overlay-title">FIM DE JOGO</h1>
+        <p id="overlay-message">Você foi derrotado!</p>
+        <p class="final-score">Pontuação Final: <span id="final-score">0</span></p>
+        <button id="restart-btn">Jogar de Novo</button>
+      </div>
+    </div>
+
+    <div class="controls-hint">
+      <span><strong>Setas (← ↑ →)</strong>: Mover e Pular</span>
+      <span><strong>Espaço</strong>: Atirar Bola de Fogo</span>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
